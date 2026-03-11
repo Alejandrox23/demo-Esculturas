@@ -1,0 +1,248 @@
+/* ========================= */
+/* VARIABLES */
+/* ========================= */
+
+:root{
+
+--amarillo:#ffd000;
+--blanco:#ffffff;
+--gris:#2a2a2a;
+--gris2:#3a3a3a;
+
+}
+
+
+/* ========================= */
+/* LAYOUT BASE */
+/* ========================= */
+
+html, body{
+
+height:100%;
+
+}
+
+body{
+
+background: linear-gradient(135deg,#2a2a2a,#3a3a3a);
+
+color:var(--blanco);
+
+font-family:"Segoe UI",sans-serif;
+
+/* layout vertical */
+display:flex;
+flex-direction:column;
+
+/* ocupa toda la pantalla */
+min-height:100vh;
+
+}
+
+
+/* ========================= */
+/* CONTENIDO PRINCIPAL */
+/* esto empuja el footer abajo */
+/* ========================= */
+
+main{
+
+flex:1;
+
+}
+
+
+/* ========================= */
+/* NAVBAR BASE */
+/* ========================= */
+
+.navbar-custom{
+
+background:rgba(35,35,35,0.75);
+
+backdrop-filter:blur(10px);
+
+padding:18px 0;
+
+transition:all .35s ease;
+
+border-bottom:1px solid rgba(255,208,0,.2);
+
+}
+
+
+/* NAVBAR AL HACER SCROLL */
+
+.navbar-custom.scrolled{
+
+background:#1e1e1e;
+
+box-shadow:0 6px 18px rgba(0,0,0,.35);
+
+padding:12px 0;
+
+}
+
+
+/* ========================= */
+/* LOGO */
+/* ========================= */
+
+.brand-logo{
+
+font-weight:700;
+
+color:var(--amarillo)!important;
+
+font-size:1.2rem;
+
+display:flex;
+
+align-items:center;
+
+gap:10px;
+
+}
+
+
+/* punto animado logo */
+
+.logo-dot{
+
+width:10px;
+height:10px;
+
+background:var(--amarillo);
+
+border-radius:50%;
+
+box-shadow:0 0 10px var(--amarillo);
+
+animation:pulse 2s infinite;
+
+}
+
+
+/* animación */
+
+@keyframes pulse{
+
+0%{transform:scale(1);opacity:1;}
+50%{transform:scale(1.4);opacity:.7;}
+100%{transform:scale(1);opacity:1;}
+
+}
+
+
+/* ========================= */
+/* LINKS */
+/* ========================= */
+
+.nav-menu .nav-link{
+
+color:var(--blanco)!important;
+
+margin-left:30px;
+
+font-weight:500;
+
+position:relative;
+
+transition:.25s;
+
+}
+
+
+/* subrayado animado */
+
+.nav-menu .nav-link::after{
+
+content:"";
+
+position:absolute;
+
+bottom:-6px;
+
+left:0;
+
+height:2px;
+
+width:0;
+
+background:var(--amarillo);
+
+transition:.35s;
+
+}
+
+
+/* hover */
+
+.nav-menu .nav-link:hover::after{
+
+width:100%;
+
+}
+
+.nav-menu .nav-link:hover{
+
+color:var(--amarillo)!important;
+
+}
+
+
+/* link activo */
+
+.nav-menu .nav-link.active{
+
+color:var(--amarillo)!important;
+
+}
+
+.nav-menu .nav-link.active::after{
+
+width:100%;
+
+}
+
+
+/* ========================= */
+/* FOOTER */
+/* ========================= */
+
+.footer{
+
+background:#1e1e1e;
+
+border-top:2px solid var(--amarillo);
+
+padding:25px;
+
+margin-top:auto;
+
+}
+
+.footer p{
+
+margin:0;
+
+opacity:.8;
+
+}
+
+
+/* ========================= */
+/* RESPONSIVE */
+/* ========================= */
+
+@media(max-width:768px){
+
+.nav-menu .nav-link{
+
+margin-left:0;
+
+padding:12px 0;
+
+}
+
+}

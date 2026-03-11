@@ -1,0 +1,494 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Demo Mujeres Icónicas</title>
+
+<!-- Bootstrap -->
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<!-- CSS -->
+<link rel="stylesheet" href="base.css">
+<link rel="stylesheet" href="galeria.css">
+
+</head>
+
+<body>
+
+<!-- ========================= -->
+<!-- NAVBAR MODERNO -->
+<!-- ========================= -->
+<nav id="navbar" class="navbar navbar-expand-lg navbar-custom">
+
+<div class="container">
+
+<!-- LOGO / TITULO -->
+<a class="navbar-brand brand-logo" href="#">
+<span class="logo-dot"></span>
+Demo Mujeres Icónicas
+</a>
+
+<!-- BOTON MOBILE -->
+<button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu">
+
+<span class="navbar-toggler-icon"></span>
+
+</button>
+
+
+<!-- MENU -->
+<div class="collapse navbar-collapse justify-content-end" id="menu">
+
+<ul class="navbar-nav nav-menu">
+
+<li class="nav-item">
+<a class="nav-link active" href="#">Inicio</a>
+</li>
+
+<li class="nav-item">
+<a class="nav-link" href="#">Galería</a>
+</li>
+
+<li class="nav-item">
+<a class="nav-link" href="#">Autisiantes</a>
+</li>
+
+</ul>
+
+</div>
+
+</div>
+
+</nav>
+
+
+
+<!-- CONTENIDO DEMO SOLO PARA SCROLL -->
+<main class="content-demo">
+<!-- ========================================= -->
+<!-- SECCIÓN GALERÍA DIGITAL - MATILDE HIDALGO -->
+<!-- ========================================= -->
+<section id="galeria" class="gallery-section">
+  <div class="container-fluid px-lg-5">
+
+    <!-- Encabezado -->
+    <div class="row justify-content-center">
+      <div class="col-12 col-xl-10 text-center">
+        <span class="gallery-kicker">Archivo documental interactivo</span>
+        <h2 class="gallery-title">Galería Digital de Matilde Hidalgo</h2>
+        <p class="gallery-subtitle">
+          Un recorrido visual y documental sobre la vida, el legado y la trascendencia histórica
+          de una de las figuras más influyentes del Ecuador.
+        </p>
+      </div>
+    </div>
+
+    <div class="row g-4 align-items-start mt-3">
+
+      <!-- ========================================= -->
+      <!-- NAVEGACIÓN DE OBRAS / THUMBNAILS -->
+      <!-- ========================================= -->
+      <div class="col-12 col-lg-3">
+        <aside class="gallery-nav-wrap">
+          <div class="gallery-nav-header">
+            <h3 class="gallery-nav-title">Obras</h3>
+            <p class="gallery-nav-text">
+              Selecciona una pieza del recorrido.
+            </p>
+          </div>
+
+          <div class="gallery-nav" id="galleryNav">
+
+            <button class="gallery-thumb active" data-slide="0" type="button">
+              <img
+                src="https://commons.wikimedia.org/wiki/Special:FilePath/Matilde%20Hidalgo.jpg"
+                alt="Retrato de Matilde Hidalgo"
+              >
+              <span>
+                <strong>Retrato Histórico</strong>
+                <small>Identidad y memoria visual</small>
+              </span>
+            </button>
+
+            <button class="gallery-thumb" data-slide="1" type="button">
+              <img
+                src="https://commons.wikimedia.org/wiki/Special:FilePath/Sep29%20Woman%20of%20the%20Day.png"
+                alt="Ilustración conmemorativa de Matilde Hidalgo"
+              >
+              <span>
+                <strong>Conmemoración</strong>
+                <small>Reconocimiento contemporáneo</small>
+              </span>
+            </button>
+
+            <button class="gallery-thumb" data-slide="2" type="button">
+              <img
+                src="https://commons.wikimedia.org/wiki/Special:FilePath/Matilde%20Hidalgo%20at%20centre%20of%20assemblywomen%20at%20ECUADOR%2C%207%20March%202024.jpg"
+                alt="Referencia contemporánea a Matilde Hidalgo"
+              >
+              <span>
+                <strong>Legado Político</strong>
+                <small>Presencia en la memoria pública</small>
+              </span>
+            </button>
+
+            <button class="gallery-thumb" data-slide="3" type="button">
+              <img
+                src="https://commons.wikimedia.org/wiki/Special:FilePath/Condecoraci%C3%B3n%20Matilde%20Hidalgo%20a%20la%20cultura.jpg"
+                alt="Condecoración Matilde Hidalgo a la cultura"
+              >
+              <span>
+                <strong>Distinción Cultural</strong>
+                <small>Huella simbólica y estatal</small>
+              </span>
+            </button>
+
+            <button class="gallery-thumb" data-slide="4" type="button">
+              <img
+                src="https://commons.wikimedia.org/wiki/Special:FilePath/Matilde%20Hidalgo.jpg"
+                alt="Imagen final sobre el legado de Matilde Hidalgo"
+              >
+              <span>
+                <strong>Ficha Biográfica</strong>
+                <small>Datos esenciales de consulta</small>
+              </span>
+            </button>
+
+          </div>
+        </aside>
+      </div>
+
+      <!-- ========================================= -->
+      <!-- VISOR PRINCIPAL -->
+      <!-- ========================================= -->
+      <div class="col-12 col-lg-9">
+        <div class="gallery-stage" id="galleryStage">
+
+          <!-- ============================== -->
+          <!-- SLIDE 1 -->
+          <!-- ============================== -->
+          <article class="gallery-slide active" data-index="0">
+            <div class="row g-4 align-items-start">
+              <div class="col-12 col-xl-7">
+                <div class="gallery-media-card">
+                  <div class="gallery-media-topbar">
+                    <span class="dot"></span>
+                    <span class="dot"></span>
+                    <span class="dot"></span>
+                  </div>
+
+                  <div class="gallery-video-wrap">
+                    <div class="ratio ratio-16x9">
+                      <iframe
+                        src="https://www.youtube.com/embed/KdbuudOctvo"
+                        title="Homenaje a Matilde Hidalgo"
+                        allowfullscreen
+                      ></iframe>
+                    </div>
+                  </div>
+
+                  <figure class="gallery-figure">
+                    <img
+                      src="https://commons.wikimedia.org/wiki/Special:FilePath/Matilde%20Hidalgo.jpg"
+                      alt="Retrato histórico de Matilde Hidalgo"
+                      class="gallery-main-image"
+                    >
+                    <figcaption>
+                      Retrato histórico de Matilde Hidalgo de Procel.
+                    </figcaption>
+                  </figure>
+                </div>
+              </div>
+
+              <div class="col-12 col-xl-5">
+                <div class="gallery-info-card">
+                  <span class="info-tag">Obra 01</span>
+                  <h3 class="info-title">Matilde Hidalgo de Procel</h3>
+                  <p class="info-text">
+                    Médica, poeta, sufragista y figura pionera de los derechos civiles en Ecuador.
+                    Su trayectoria representa una ruptura histórica frente a las barreras educativas,
+                    profesionales y políticas impuestas a las mujeres de su tiempo.
+                  </p>
+
+                  <div class="info-highlight">
+                    <h4>Descripción curatorial</h4>
+                    <p>
+                      Esta primera pieza presenta a Matilde Hidalgo desde su dimensión histórica:
+                      una mujer que transformó la representación femenina en el ámbito público y
+                      dejó una huella decisiva en la vida política y social ecuatoriana.
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- ============================== -->
+          <!-- SLIDE 2 -->
+          <!-- ============================== -->
+          <article class="gallery-slide" data-index="1">
+            <div class="row g-4 align-items-start">
+              <div class="col-12 col-xl-7">
+                <div class="gallery-media-card">
+                  <div class="gallery-media-topbar">
+                    <span class="dot"></span>
+                    <span class="dot"></span>
+                    <span class="dot"></span>
+                  </div>
+
+                  <figure class="gallery-figure gallery-figure-only">
+                    <img
+                      src="https://commons.wikimedia.org/wiki/Special:FilePath/Sep29%20Woman%20of%20the%20Day.png"
+                      alt="Ilustración conmemorativa de Matilde Hidalgo"
+                      class="gallery-main-image"
+                    >
+                    <figcaption>
+                      Imagen conmemorativa sobre Matilde Hidalgo.
+                    </figcaption>
+                  </figure>
+                </div>
+              </div>
+
+              <div class="col-12 col-xl-5">
+                <div class="gallery-info-card">
+                  <span class="info-tag">Obra 02</span>
+                  <h3 class="info-title">Reconocimiento y memoria</h3>
+                  <p class="info-text">
+                    La figura de Matilde Hidalgo ha trascendido el relato biográfico para convertirse
+                    en un símbolo de ciudadanía, participación y transformación social. Su nombre
+                    permanece vinculado al avance histórico de las mujeres en los espacios de decisión.
+                  </p>
+
+                  <div class="info-highlight">
+                    <h4>Lectura interpretativa</h4>
+                    <p>
+                      Esta pieza aborda cómo la memoria visual contemporánea resignifica su legado,
+                      convirtiéndolo en una referencia permanente para los discursos de igualdad,
+                      representación política y justicia social.
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- ============================== -->
+          <!-- SLIDE 3 -->
+          <!-- ============================== -->
+          <article class="gallery-slide" data-index="2">
+            <div class="row g-4 align-items-start">
+              <div class="col-12 col-xl-7">
+                <div class="gallery-media-card">
+                  <div class="gallery-media-topbar">
+                    <span class="dot"></span>
+                    <span class="dot"></span>
+                    <span class="dot"></span>
+                  </div>
+
+                  <figure class="gallery-figure gallery-figure-only">
+                    <img
+                      src="https://commons.wikimedia.org/wiki/Special:FilePath/Matilde%20Hidalgo%20at%20centre%20of%20assemblywomen%20at%20ECUADOR%2C%207%20March%202024.jpg"
+                      alt="Representación contemporánea del legado político de Matilde Hidalgo"
+                      class="gallery-main-image"
+                    >
+                    <figcaption>
+                      Referencia contemporánea al legado político de Matilde Hidalgo.
+                    </figcaption>
+                  </figure>
+                </div>
+              </div>
+
+              <div class="col-12 col-xl-5">
+                <div class="gallery-info-card">
+                  <span class="info-tag">Obra 03</span>
+                  <h3 class="info-title">Legado político</h3>
+                  <p class="info-text">
+                    La proyección histórica de Matilde Hidalgo permanece en la memoria cívica del
+                    país. Su nombre continúa asociado a la participación política femenina y a la
+                    ampliación del concepto de ciudadanía en Ecuador.
+                  </p>
+
+                  <div class="timeline-card">
+                    <h4>Hitos</h4>
+                    <ul class="timeline-list">
+                      <li><span>1889</span> Nace en Loja, Ecuador.</li>
+                      <li><span>1924</span> Se convierte en la primera mujer en votar en Ecuador.</li>
+                      <li><span>Siglo XX</span> Consolida una trayectoria profesional y pública pionera.</li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- ============================== -->
+          <!-- SLIDE 4 -->
+          <!-- ============================== -->
+          <article class="gallery-slide" data-index="3">
+            <div class="row g-4 align-items-start">
+              <div class="col-12 col-xl-7">
+                <div class="gallery-media-card">
+                  <div class="gallery-media-topbar">
+                    <span class="dot"></span>
+                    <span class="dot"></span>
+                    <span class="dot"></span>
+                  </div>
+
+                  <figure class="gallery-figure gallery-figure-only">
+                    <img
+                      src="https://commons.wikimedia.org/wiki/Special:FilePath/Condecoraci%C3%B3n%20Matilde%20Hidalgo%20a%20la%20cultura.jpg"
+                      alt="Condecoración Matilde Hidalgo a la cultura"
+                      class="gallery-main-image"
+                    >
+                    <figcaption>
+                      Distinción simbólica vinculada al nombre de Matilde Hidalgo.
+                    </figcaption>
+                  </figure>
+                </div>
+              </div>
+
+              <div class="col-12 col-xl-5">
+                <div class="gallery-info-card">
+                  <span class="info-tag">Obra 04</span>
+                  <h3 class="info-title">Proyección cultural</h3>
+                  <p class="info-text">
+                    El nombre de Matilde Hidalgo ha sido incorporado a reconocimientos y símbolos
+                    públicos, lo que evidencia la permanencia de su figura más allá del hecho histórico.
+                    Su legado actúa hoy como referente cultural y pedagógico.
+                  </p>
+
+                  <div class="info-highlight">
+                    <h4>Valor patrimonial</h4>
+                    <p>
+                      Esta obra muestra cómo una trayectoria individual puede transformarse en memoria
+                      colectiva y convertirse en emblema institucional de la contribución femenina a la sociedad.
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- ============================== -->
+          <!-- SLIDE 5 -->
+          <!-- ============================== -->
+          <article class="gallery-slide" data-index="4">
+            <div class="row g-4 align-items-start">
+              <div class="col-12 col-xl-7">
+                <div class="gallery-media-card">
+                  <div class="gallery-media-topbar">
+                    <span class="dot"></span>
+                    <span class="dot"></span>
+                    <span class="dot"></span>
+                  </div>
+
+                  <figure class="gallery-figure gallery-figure-only">
+                    <img
+                      src="https://commons.wikimedia.org/wiki/Special:FilePath/Matilde%20Hidalgo.jpg"
+                      alt="Imagen de Matilde Hidalgo para ficha técnica"
+                      class="gallery-main-image"
+                    >
+                    <figcaption>
+                      Consulta biográfica y ficha técnica profesional.
+                    </figcaption>
+                  </figure>
+                </div>
+              </div>
+
+              <div class="col-12 col-xl-5">
+                <div class="gallery-info-card">
+                  <span class="info-tag">Obra 05</span>
+                  <h3 class="info-title">Ficha técnica y bibliografía</h3>
+
+                  <div class="technical-sheet">
+                    <div class="sheet-item">
+                      <span class="sheet-label">Nombre completo</span>
+                      <span class="sheet-value">Matilde Hidalgo Navarro de Procel</span>
+                    </div>
+                    <div class="sheet-item">
+                      <span class="sheet-label">Nacimiento</span>
+                      <span class="sheet-value">29 de septiembre de 1889</span>
+                    </div>
+                    <div class="sheet-item">
+                      <span class="sheet-label">Lugar de nacimiento</span>
+                      <span class="sheet-value">Loja, Ecuador</span>
+                    </div>
+                    <div class="sheet-item">
+                      <span class="sheet-label">Profesión</span>
+                      <span class="sheet-value">Médica, poeta, política y activista</span>
+                    </div>
+                    <div class="sheet-item">
+                      <span class="sheet-label">Aporte destacado</span>
+                      <span class="sheet-value">Pionera del sufragio femenino en Ecuador</span>
+                    </div>
+                    <div class="sheet-item">
+                      <span class="sheet-label">Fallecimiento</span>
+                      <span class="sheet-value">20 de febrero de 1974</span>
+                    </div>
+                  </div>
+
+                  <div class="bibliography-box">
+                    <h4>Bibliografía referencial</h4>
+                    <ul class="bibliography-list">
+                      <li>Wikipedia. <em>Matilde Hidalgo</em>.</li>
+                      <li>Wikimedia Commons. <em>Category: Matilde Hidalgo</em>.</li>
+                      <li>CNE Ecuador. <em>Homenaje a Matilde Hidalgo, por los 100 años del voto femenino</em>.</li>
+                      <li>Wikimedia Commons. <em>Condecoración Matilde Hidalgo a la cultura</em>.</li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </article>
+
+        </div>
+
+        <!-- ========================================= -->
+        <!-- CONTROLES -->
+        <!-- ========================================= -->
+        <div class="gallery-controls">
+          <button class="gallery-control-btn" id="prevSlide" type="button" aria-label="Obra anterior">
+            ‹
+          </button>
+          <div class="gallery-progress">
+            <span class="gallery-progress-line"></span>
+          </div>
+          <button class="gallery-control-btn" id="nextSlide" type="button" aria-label="Obra siguiente">
+            ›
+          </button>
+        </div>
+
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+
+
+<!-- ========================= -->
+<!-- FOOTER -->
+<!-- ========================= -->
+<footer class="footer">
+
+<div class="container text-center">
+
+<p>© 2026 Demo Mujeres Icónicas</p>
+
+</div>
+
+</footer>
+
+
+<!-- Bootstrap -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+<!-- JS -->
+<script src="index.js"></script>
+
+</body>
+</html>
